@@ -2,6 +2,8 @@
 
 輸入一位電信顧客的資料，預測他流失的機率與風險等級，並列出影響這次預測最大的 5 個因素。
 
+> 🎡 更多作品都在 **[小丸童樂園](https://wanwanhsieh.github.io/xiaowantong-park/)**
+
 ![單筆預測畫面](docs/images/predict-desktop.png)
 
 <details>
