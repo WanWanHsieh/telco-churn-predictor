@@ -79,6 +79,27 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
+/* 提示框文字：Element Plus 預設色對比只有 2.6～2.8，改用深色以達 4.5（WCAG AA） */
+html .el-alert--info.is-light,
+html .el-alert--info.is-light .el-alert__description {
+  color: var(--el-text-color-secondary);
+}
+
+html .el-alert--error.is-light,
+html .el-alert--error.is-light .el-alert__description {
+  color: var(--risk-high-text);
+}
+
+html .el-alert--warning.is-light,
+html .el-alert--warning.is-light .el-alert__description {
+  color: var(--risk-medium-text);
+}
+
+html .el-alert--success.is-light,
+html .el-alert--success.is-light .el-alert__description {
+  color: var(--risk-low-text);
+}
+
 /* 手機輸入框字級 >= 16px，避免 iOS 自動放大 */
 @media (max-width: 767px) {
   input,
