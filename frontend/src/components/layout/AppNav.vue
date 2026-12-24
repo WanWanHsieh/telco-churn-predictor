@@ -95,9 +95,12 @@ watch(
   flex-wrap: wrap;
 }
 
+/* 單行文字以基線對齊，再用 wrap＋align-content 讓整行垂直置中 */
 .app-nav__brand {
   display: flex;
   min-height: 56px;
+  flex-wrap: wrap;
+  align-content: center;
   align-items: baseline;
   gap: 8px;
   color: var(--el-text-color-primary);
